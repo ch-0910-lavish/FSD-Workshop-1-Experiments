@@ -1,0 +1,25 @@
+# Reference .gitignore for Node.js + Express + MongoDB projects
+# (The active .gitignore for this repository is located at the repo root.)
+
+# Dependencies (never commit)
+node_modules/
+
+# Environment variables and secrets (never commit)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Build outputs
+dist/
+build/
+
+# Logs
+npm-debug.log*
+*.log
+
+# OS / Editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
