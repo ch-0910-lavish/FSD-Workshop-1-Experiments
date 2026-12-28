@@ -1,0 +1,14 @@
+{
+  "name": "exp06-express-pages",
+  "version": "1.0.0",
+  "description": "Experiment 6: Express Server Serving Separate HTML Pages Using fs Module",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | FSD Workshop-I</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; margin: 0; background: #f4f6f9; color: #1f2937; }
+    nav { background: #1e3a8a; padding: 1rem 2rem; display: flex; gap: 1.5rem; align-items: center; }
+    nav a { color: #dbeafe; text-decoration: none; font-weight: 500; }
+    nav a.active, nav a:hover { color: #fff; text-decoration: underline; }
+    main { max-width: 780px; margin: 3rem auto; background: #fff; padding: 2.5rem; border-radius: 12px; box-shadow: 0 6px 20px rgba(0,0,0,0.06); }
+    h1 { color: #1e3a8a; margin-top: 0; }
+    table { border-collapse: collapse; width: 100%; margin-top: 1rem; }
+    td { padding: 0.65rem 0.5rem; border-bottom: 1px solid #e5e7eb; }
+    td:first-child { font-weight: 600; width: 180px; color: #374151; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/about">About</a>
+    <a href="/contact" class="active">Contact</a>
+  </nav>
+  <main>
+    <h1>Contact Page</h1>
+    <p>This page is served from <code>public/contact.html</code> via the Express route <code>GET /contact</code>.</p>
+    <table>
+      <tr><td>Student Name</td><td>Lavish Bana</td></tr>
+      <tr><td>Roll Number</td><td>2500320310069</td></tr>
+      <tr><td>Branch / Section</td><td>B.Tech ECE – Section A</td></tr>
+      <tr><td>Faculty Member</td><td>Mr. Zishan</td></tr>
+      <tr><td>College</td><td>ABES Engineering College, Ghaziabad</td></tr>
+    </table>
+  </main>
+</body>
+</html>
